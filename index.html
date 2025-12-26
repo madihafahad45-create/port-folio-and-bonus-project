@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML & CSS Practice</title>
+
+    <style>
+        /* ===== Global Styles ===== */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413");
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #333;
+            text-align: center;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        /* ===== Navigation Bar ===== */
+        nav {
+            background-color: #222;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* ===== Sections ===== */
+        header,
+        main,
+        footer {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* ===== Image ===== */
+        .profile-img {
+            width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 20px auto;
+        }
+
+        /* ===== Table ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table,
+        th,
+        td {
+            border: 2px solid #333;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* ===== Form ===== */
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        /* ===== Box Design ===== */
+        .box {
+            width: 300px;
+            height: 200px;
+            background-color: lightblue;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+        }
+
+        /* ===== Flexbox Layout ===== */
+        .flex-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        p.paragraph {
+            color: white;
+            text-align: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        h1.heading {
+            color: white;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+
+        .faq-container {
+            max-width: 700px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .faq {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+
+        .faq:last-child {
+            border-bottom: none;
+        }
+
+        .faq h3 {
+            margin: 0;
+            color: #2c7be5;
+            font-size: 18px;
+        }
+
+        .faq p {
+            margin-top: 8px;
+            color: #555;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        code {
+            background-color: #f1f1f1;
+            padding: 4px 6px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            .flex-container {
+                flex-direction: column;
+            }
+        }
+
+        footer {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== Navigation ===== -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About-us</a>
+        <a href="result-card.html" target="_blank">Result Card</a>
+        <a href="menu-card.html" target="_blank">Menu Card</a>
+        <a href="login-form.html" target="_blank">Login Form</a>
+        <a href="landing-page.html" target="_blank">School Cource</a>
+        <a href="contact-us.html" target="_blank">Contact</a>
+    </nav>
+
+    <!-- ===== Header ===== -->
+    <h1 class="heading">Madiha fahad</h1>
+    <img src="images/effiltower.webp" class="profile-img">
+    <p class="paragraph">I am a web development student.</p>
+    <p class="paragraph">I love HTML and CSS.</p>
+    <p class="paragraph">I want to become a professional web designer.</p>
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+
+        <h2>Favorite Foods</h2>
+        <ol>
+            <li>Biryani</li>
+            <li>Pizza</li>
+            <li>Burger</li>
+            <li>Pasta</li>
+            <li>Ice Cream</li>
+        </ol>
+
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Coding</li>
+            <li>Reading</li>
+            <li>Gaming</li>
+            <li>Traveling</li>
+        </ul>
+
+        <h2>Favorite Website</h2>
+        <a href="https://www.google.com" target="_blank"><img src="images/download.jfif" alt="">Visit Google</a>
+
+
+        <!-- ===== Table ===== -->
+        <h2>Student Table</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Roll Number</th>
+            </tr>
+            <tr>
+                <td>Ali</td>
+                <td>10</td>
+                <td>01</td>
+            </tr>
+            <tr>
+                <td>Ahmed</td>
+                <td>10</td>
+                <td>02</td>
+            </tr>
+        </table>
+
+        <center>
+            <h2 class="level-2">Level 2 -intermidiate </h2>
+        </center>
+        <!-- ===== Registration Form ===== -->
+        <h2>Registration Form</h2>
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="tel" placeholder="Phone">
+            <input type="password" placeholder="Password">
+            <button type="submit">Submit</button>
+        </form>
+        <center>
+            <h2 class="level-2">CSS-Level-2 -intermidiate </h2>
+        </center>
+
+        <!-- ===== Box ===== -->
+        <div class="box">
+            <h3>CSS Box</h3>
+            <p>This is a styled box.</p>
+        </div>
+        <center>
+            <h2 class="level-3">CSS-Level-3 -intermidiate </h2>
+        </center>
+        <!-- ===== Flex Layout ===== -->
+        <div class="flex-container">
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>This is a card design.</p>
+            </div>
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>This is another card.</p>
+            </div>
+        </div>
+        <div class="faq-container">
+            <h1>🎨 CSS Practice FAQ<br>Level 1 – Basic Styling</h1>
+
+            <div class="faq">
+                <h3>1. How do I change the background color of my webpage?</h3>
+                <p>
+                    You can change the background color by applying CSS to the
+                    <code>body</code> element.
+                </p>
+                <code>
+                    body { background-color: lightblue; }
+                </code>
+            </div>
+
+            <div class="faq">
+                <h3>2. How can I change the font color and font size of headings and paragraphs?</h3>
+                <p>
+                    Use CSS selectors like <code>h1</code> and <code>p</code> to style text.
+                </p>
+                <code>
+                    h1 { color: blue; font-size: 30px; } <br>
+                    p { color: #555; font-size: 16px; }
+                </code>
+            </div>
+
+            <div class="faq">
+                <h3>3. How do I add borders to a table?</h3>
+                <p>
+                    Apply the <code>border</code> property to the table, table headers,
+                    and table cells.
+                </p>
+                <code>
+                    table, th, td { border: 1px solid black; border-collapse: collapse; }
+                </code>
+            </div>
+
+            <div class="faq">
+                <h3>4. How do I apply padding and margin to a box or div?</h3>
+                <p>
+                    Use the <code>padding</code> property for inner space and
+                    <code>margin</code> for outer space.
+                </p>
+                <code>
+                    .box { padding: 20px; margin: 30px; }
+                </code>
+            </div>
+
+        </div>
+        <h2>Favorite Website</h2>
+        <a href="https://madihafahad45-create.github.io/-my-own-web-site/" target="_blank"> <img
+                src="images/stellina perfumes.jpg" alt="">
+            Visit My Web Page</a>
+
+        <!-- ===== YouTube Video ===== -->
+        <h2>YouTube Video</h2>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/HcOc7P5BMi4" frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+    </main>
+
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>© 2025 HTML & CSS Practice</p>
+    </footer>
+
+
+
+</body>
+
+</html>
